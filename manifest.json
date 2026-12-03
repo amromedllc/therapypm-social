@@ -1,0 +1,803 @@
+{
+ "2026-12-06-ot-2027": {
+  "key": "d06_ot",
+  "date": "Sun, Dec 6",
+  "hook": "OTs: your codes don't change in 2027. Your pay might.",
+  "type": "image",
+  "alts": [
+   "OTs · 2027 Your codes don't change in 2027. Your pay might, and for once it's good news. Per AOTA OT evaluation and treatment codes stay the same. AOTA expects a modest Medicare payment increase from practice-expense changes. Commercial and Medicaid rates follow their own rules. Check your payer mix."
+  ],
+  "count": 1
+ },
+ "2026-12-07-medicare-2027": {
+  "key": "d07_mpfs",
+  "date": "Mon, Dec 7",
+  "hook": "Medicare's 2027 rates are final: winners and losers for therapy",
+  "type": "carousel",
+  "alts": [
+   "Medicare 2027 Medicare's 2027 rates are final. What the final fee schedule means for therapy practices.",
+   "The headline The final rule is out CMS released the CY 2027 Physician Fee Schedule final rule in November. It sets Medicare rates for therapy services from January 1.",
+   "OT and PT Modest gains Practice-expense changes help AOTA expects a modest overall increase for OT, even with a lower conversion factor.",
+   "Speech-language pathology About −5% Many SLP services take a cut ASHA estimates practice-expense changes could cut payment for many SLP services. CMS also finalized a Medicare-only pediatric code, G0903.",
+   "Do this before Jan 1 Your Medicare checklist Load the 2027 Medicare fee schedule Update expected payments in your billing system Telehealth: extended through Dec 31, 2027 Watch your first January Medicare remits",
+   "Save + share Send this to whoever owns your fee schedules. Not financial advice. Check final rates for your locality. Follow @use.therapypm"
+  ],
+  "count": 6
+ },
+ "2026-12-08-oig-aba-audits": {
+  "key": "d08_oig",
+  "date": "Tue, Dec 8",
+  "hook": "Federal auditors found problems in 100% of sampled ABA records. Again.",
+  "type": "carousel",
+  "alts": [
+   "ABA compliance Federal auditors found problems in 100% of sampled ABA records.",
+   "Colorado, 2026 $77.8M in improper or potentially improper ABA payments HHS-OIG found every one of 100 sampled enrollee-months had at least one improper or potentially improper claim line. Source: HHS-OIG audit A-09-24-02004.",
+   "Not just Colorado A pattern of ABA audits OIG has published similar audits of ABA billing in Indiana, Wisconsin and Maine Medicaid. The takeaway If your state hasn't been audited yet, assume it could be.",
+   "What auditors check 5 things every record needs Notes that support every billed unit Session times that match units billed A current treatment plan and authorization Credentialed, properly supervised providers Signatures on every note",
+   "This month Audit-proof your records Spot-check 10 notes against their claims Fix missing signatures now Compare auths to units used Make supervision easy to prove",
+   "Save + share Send this to your clinical director. Not legal advice. Review with your compliance lead. Follow @use.therapypm"
+  ],
+  "count": 6
+ },
+ "2026-12-09-monday-reports": {
+  "key": "d09_reports",
+  "date": "Wed, Dec 9",
+  "hook": "3 reports every clinic owner should open on Monday",
+  "type": "carousel",
+  "alts": [
+   "Your Monday check 3 reports every clinic owner should open on Monday. 5 minutes. Fewer surprises all week.",
+   "Report 1 Missing credentials Who can't be billed yet, and why. Missing credentials Sample data J. Rivera RBT · certification expired Open A. Chen SLP · payer enrollment pending Open M. Patel BCBA · license renews in 21 days Open",
+   "Report 2 Sessions rendered, not billed Money you've already earned, sitting on the table. Rendered, not billed Sample data Older than 14 days 18 Bill 7–14 days 26 Bill This week 41 Bill",
+   "Report 3 Expired authorizations Sessions at risk of denial. Authorizations Sample data Expired 6 Renew Expiring in 30 days 14 Review Units nearly used 9 Review",
+   "Save + share All three are built into TherapyPM. 14-day free trial, link in bio. Follow @use.therapypm"
+  ],
+  "count": 5
+ },
+ "2026-12-10-state-aba-rate-cuts": {
+  "key": "d10_cuts",
+  "date": "Thu, Dec 10",
+  "hook": "Is your state cutting ABA rates next?",
+  "type": "carousel",
+  "alts": [
+   "ABA · Medicaid Is your state cutting ABA rates next?",
+   "Where things stand Recent state actions State What happened Indiana Phased cuts to individual ABA rates, April 2026 and April 2027 Nebraska Deep cuts to some ABA service rates North Carolina Attempted a 10% cut to ABA rates Sources: Indiana Medicaid bulletin BT202627; Disability Scoop, Feb 2026.",
+   "Why now Budgets are under pressure States point to fast-growing ABA spending, and federal audits have added scrutiny.",
+   "How practices are preparing 5 moves to make now Know your true cost per hour of care Fix auths and denials first Broaden your payer mix Document medical necessity clearly Join your state ABA association's advocacy",
+   "Save + share Share this with another ABA owner. We'll keep tracking state rate changes. Follow @use.therapypm"
+  ],
+  "count": 5
+ },
+ "2026-12-11-telehealth-2027": {
+  "key": "d11_telehealth",
+  "date": "Fri, Dec 11",
+  "hook": "Medicare telehealth for therapists expires Dec 31, 2027.",
+  "type": "image",
+  "alts": [
+   "Medicare telehealth Dec 31, 2027 Extended for PT, OT and SLP. Not permanent. Use 2027 to plan: track which payers cover telehealth, note the modality on every session, and keep an in-person option ready."
+  ],
+  "count": 1
+ },
+ "2026-12-12-billing-myth": {
+  "key": "d12_myth",
+  "date": "Sat, Dec 12",
+  "hook": "Myth: 'Our billing is fine. We're getting paid.'",
+  "type": "carousel",
+  "alts": [
+   "Billing myth \"Our billing is fine. We're getting paid.\"",
+   "Reality Getting paid isn't the same as getting paid everything you earned.",
+   "Number 1 90+ days A/R over 90 days Money this old gets harder to collect every week.",
+   "Number 2 Denial rate Track it every month A rising denial rate is an early warning, long before cash drops.",
+   "Number 3 Unbilled Sessions delivered, never billed Revenue you already earned, still sitting in your schedule.",
+   "Save + share Know all 3? Your billing really is fine. Comment which one you track 👇 Follow @use.therapypm"
+  ],
+  "count": 6
+ },
+ "2026-12-13-notes-meme": {
+  "key": "d13_notes",
+  "date": "Sun, Dec 13",
+  "hook": "Therapists at 6 PM: 'I'll finish my notes tomorrow.'",
+  "type": "image",
+  "alts": [
+   "Therapists at 6 PM \"I'll finish my notes tomorrow.\" Therapists the next day \"Why do I have 23 notes?\" 😅"
+  ],
+  "count": 1
+ },
+ "2026-12-14-year-end-checklist": {
+  "key": "d14_yearend",
+  "date": "Mon, Dec 14",
+  "hook": "Year-end checklist for therapy practices",
+  "type": "carousel",
+  "alts": [
+   "Year-end Year-end checklist for therapy practices Tackle these in the next two weeks.",
+   "Billing Before Dec 31 Bill every unbilled session Work open denials before deadlines Load 2027 fee schedules",
+   "Insurance Before the first January session Re-verify coverage for every client Renew auths expiring in Q1 Prep for the 2027 ABA and speech codes",
+   "Team Before it lapses Check license and certification renewals Re-attest CAQH if it's due Update credentialing with each payer",
+   "Save + share Save this and share it with your office manager. 14-day free trial, link in bio. Or DM us \"2.0\". Follow @use.therapypm"
+  ],
+  "count": 5
+ },
+ "2026-12-15-medicaid-6-month": {
+  "key": "d15_medicaid6",
+  "date": "Tue, Dec 15",
+  "hook": "Some Medicaid clients must re-verify every 6 months from Jan 1.",
+  "type": "carousel",
+  "alts": [
+   "Front desk Some Medicaid clients re-verify every 6 months from Jan 1.",
+   "What's changing 3 changes from January 1, 2027 6-month redeterminations for Medicaid expansion adults Retroactive coverage cut to 1 month (expansion) or 2 months (others) Work requirements for expansion adults 19–64 (some states may delay)",
+   "Who it affects Mostly adult clients Most children aren't in the expansion group, but adult clients in mental health, speech and OT practices often are.",
+   "Front-desk checklist Protect your schedule Check eligibility before every month of care Keep client contact details current Remind clients when renewal is due Bill quickly: retroactive coverage is shorter",
+   "Save + share Send this to your front desk. Not legal advice. Check your state's timeline. Follow @use.therapypm"
+  ],
+  "count": 5
+ },
+ "2026-12-16-placeholder-auths": {
+  "key": "d16_placeholder",
+  "date": "Wed, Dec 16",
+  "hook": "Waiting on an auth? Don't stop scheduling.",
+  "type": "carousel",
+  "alts": [
+   "Authorizations Waiting on an auth? Don't stop scheduling.",
+   "The problem Payers take days. Families can't wait. If scheduling stops every time an auth is pending, clients lose sessions and staff lose hours.",
+   "The workflow Placeholder, then release Step What happens 1 Clinical team sends auth documents to billing 2 Auth request created with all codes, plus a placeholder auth 3 Sessions keep getting scheduled 4 On approval, add the auth number and release the placeholder",
+   "Why it works Care keeps moving No gap in the client's schedule One team owns the auth Nothing bills until it's approved",
+   "Save + share How does your clinic handle pending auths? Tell us in the comments 👇 Follow @use.therapypm"
+  ],
+  "count": 5
+ },
+ "2026-12-17-slp-goals-codes": {
+  "key": "d17_slpgoals",
+  "date": "Thu, Dec 17",
+  "hook": "Which new SLP code? Your goals decide.",
+  "type": "carousel",
+  "alts": [
+   "SLP · 2027 codes Which new code? Your goals decide.",
+   "Match the goal to the code Goal → code family Goal Codes Stuttering, cluttering 92654 +92655 Articulation, phonology 92656 +92657 Receptive or expressive language 92658 +92659 Speech sounds + language together 92660 +92661 Voice, resonance, upper airway 92662 +92663",
+   "Two more rules Groups and timing Groups of 2 or more: 92508 Base code: first 30 minutes Add-on: each additional 15 minutes Based on ASHA's descriptions. Check CPT time rules and payer policy.",
+   "Save + share Tag an SLP who's mapping goals this week. 14-day free trial, link in bio. Or DM us \"2.0\". Follow @use.therapypm"
+  ],
+  "count": 4
+ },
+ "2026-12-18-billing-services": {
+  "key": "d18_rcm",
+  "date": "Fri, Dec 18",
+  "hook": "Not on TherapyPM? Our billing team can still help.",
+  "type": "carousel",
+  "alts": [
+   "Billing services Not on TherapyPM? Our billing team can still help.",
+   "What we handle Therapy billing, end to end Claims submission and follow-up Prior authorizations Insurance verification Denials and appeals Payment posting",
+   "Any software Keep the system you have Our billing team works inside the practice management software you already use.",
+   "Getting started One conversation DM us \"BILLING\" and we'll set up a call to look at your current process.",
+   "Save + share DM us \"BILLING\" to talk. Specialists in ABA, speech and OT billing."
+  ],
+  "count": 5
+ },
+ "2026-12-19-pov-unbilled": {
+  "key": "d19_pov",
+  "date": "Sat, Dec 19",
+  "hook": "POV: it's the 28th and you just found 40 unbilled sessions",
+  "type": "image",
+  "alts": [
+   "POV It's the 28th and you just found 40 unbilled sessions. 😳 The fix Catch them on day 1, not day 28."
+  ],
+  "count": 1
+ },
+ "2026-12-20-telehealth-schedule": {
+  "key": "d20_tele",
+  "date": "Sun, Dec 20",
+  "hook": "Start telehealth right from the schedule",
+  "type": "carousel",
+  "alts": [
+   "Telehealth Start telehealth right from the schedule.",
+   "Today's schedule One click to join Today Sample data 9:00 AM · Speech therapy Client A · Telehealth Start 10:30 AM · ABA Client B · In clinic 1:00 PM · OT Client C · Telehealth Start",
+   "How it works No link hunting Book the session as telehealth Open today's schedule Click Start from the appointment",
+   "Save + share Telehealth, built into TherapyPM. 14-day free trial, link in bio. Follow @use.therapypm"
+  ],
+  "count": 4
+ },
+ "2026-12-21-deductible-reset": {
+  "key": "d21_deductible",
+  "date": "Mon, Dec 21",
+  "hook": "Deductibles reset Jan 1. Here's how to tell your families.",
+  "type": "carousel",
+  "alts": [
+   "Families Deductibles reset Jan 1. Here's how to tell your families.",
+   "Why it matters Surprise bills hurt trust Early in the year, families may owe more until their deductible is met. A heads-up now saves a hard conversation later.",
+   "Copy-paste template Send this before Jan 1 Message Hi! Quick heads-up: many insurance plans reset deductibles on January 1, so your out-of-pocket costs may be higher early in the year. We'll check your coverage before your first January session and let you know what to expect. Questions? Just reply.",
+   "Save + share Save the template. 14-day free trial, link in bio. Or DM us \"2.0\". Follow @use.therapypm"
+  ],
+  "count": 4
+ },
+ "2026-12-22-five-tabs": {
+  "key": "d22_tabs",
+  "date": "Tue, Dec 22",
+  "hook": "5 tabs vs 1 system",
+  "type": "image",
+  "alts": [
+   "Your practice today 5 tabs vs 1 system 5 tabs Spreadsheet Calendar Billing portal Notes app Video app TherapyPM Scheduling Notes Telehealth Billing Reports One login. One source of truth."
+  ],
+  "count": 1
+ },
+ "2026-12-23-final-cpt-checklist": {
+  "key": "d23_final",
+  "date": "Wed, Dec 23",
+  "hook": "8 days until your codes change: the final checklist",
+  "type": "carousel",
+  "alts": [
+   "CPT 2027 countdown 8 days until your codes change. The final checklist for ABA and speech practices.",
+   "ABA practices Before Jan 1 Add the 6 new codes to your system Move direct BCBA treatment to 97173 Replace 0362T and 0373T Update note templates",
+   "Speech practices Before Jan 1 Retire 92507 from templates Map every client to a new code family Build 30/15-minute timing into notes Treat 92508 as group-only",
+   "Everyone Before Jan 1 Ask payers when they adopt the codes Check auths that cross Jan 1 Update fee schedules Watch your first January claims",
+   "Save + share Save it. Send it to your team. 14-day free trial, link in bio. Or DM us \"2.0\". Follow @use.therapypm"
+  ],
+  "count": 5
+ },
+ "2026-12-24-recurring-booking": {
+  "key": "d24_recurring",
+  "date": "Thu, Dec 24",
+  "hook": "Book a recurring client in 15 seconds",
+  "type": "carousel",
+  "alts": [
+   "Scheduling Book a recurring client in 15 seconds.",
+   "New recurring session Set it once Recurring appointment Sample data Client Client A Provider Speech therapist Repeats Every Mon and Wed · 3:00 PM Until Authorization end date Save",
+   "How it works 3 steps Pick the client and provider Choose the days and time Save. The whole series is booked",
+   "Save + share Scheduling that keeps up. 14-day free trial, link in bio. Follow @use.therapypm"
+  ],
+  "count": 4
+ },
+ "2026-12-25-happy-holidays": {
+  "key": "d25_holiday",
+  "date": "Fri, Dec 25",
+  "hook": "Happy holidays from the TherapyPM team",
+  "type": "image",
+  "alts": [
+   "From all of us Happy holidays 🎄 Thank you to every therapist, BCBA and clinic team who shows up for their clients."
+  ],
+  "count": 1
+ },
+ "2026-12-26-electronic-prior-auth": {
+  "key": "d26_epa",
+  "date": "Sat, Dec 26",
+  "hook": "Faster prior auths in 2027? What payers must now do.",
+  "type": "carousel",
+  "alts": [
+   "Prior authorization Faster prior auths in 2027? What many payers must now do.",
+   "The rule CMS-0057-F By January 1, 2027, impacted payers must support a Prior Authorization API, so requests can move electronically.",
+   "Which payers Who it covers Medicare Advantage plans Medicaid and CHIP ACA marketplace plans Most employer plans aren't covered by this rule.",
+   "Already in effect Decision deadlines 72 hours for expedited requests 7 calendar days for standard requests For impacted payers, since January 2026.",
+   "What to do Get ready Ask payers about electronic prior auth Keep clinical documents ready to send Track decision times by payer",
+   "Save + share Send this to whoever submits your auths. 14-day free trial, link in bio. Or DM us \"2.0\". Follow @use.therapypm"
+  ],
+  "count": 6
+ },
+ "2026-12-27-five-numbers": {
+  "key": "d27_numbers",
+  "date": "Sun, Dec 27",
+  "hook": "5 numbers to track in your practice in 2027",
+  "type": "carousel",
+  "alts": [
+   "Planning 2027 5 numbers to track in 2027 Set goals with numbers, not guesses.",
+   "Number 1 Denial rate Denied claims ÷ claims submitted. Watch the trend every month.",
+   "Number 2 Days in A/R How long it takes, on average, to get paid.",
+   "Number 3 Cancellation rate Late cancels and no-shows ÷ scheduled sessions.",
+   "Number 4 Unbilled sessions Sessions delivered but not yet billed.",
+   "Number 5 Auth utilization Units used ÷ units approved. Low means lost care and revenue.",
+   "Save + share Which one do you track already? Comment below 👇 Follow @use.therapypm"
+  ],
+  "count": 7
+ },
+ "2026-12-28-old-vs-new-codes": {
+  "key": "d28_cheatsheet",
+  "date": "Mon, Dec 28",
+  "hook": "Thursday, your codes change. Here's what to bill.",
+  "type": "carousel",
+  "alts": [
+   "CPT 2027 Thursday, your codes change. Here's what to bill.",
+   "ABA · old → new Adaptive behavior Before From Jan 1 97155 (direct BCBA treatment) 97173 0362T 97148 +97149 0373T 97159 +97160 Planning, no client present 97180 (new) Confirm descriptors in the official CPT® 2027 code book.",
+   "Speech · old → new Speech-language Before From Jan 1 92507 fluency 92654 +92655 92507 speech sound 92656 +92657 92507 language 92658 +92659 92507 sound + language 92660 +92661 92507 voice/resonance 92662 +92663 92508 is now group-only. Source: ASHA.",
+   "Save + share Send this to your team today. 14-day free trial, link in bio. Or DM us \"2.0\". Follow @use.therapypm"
+  ],
+  "count": 4
+ },
+ "2026-12-29-bcba-last-call": {
+  "key": "d29_bcba",
+  "date": "Tue, Dec 29",
+  "hook": "Last call: BCBA applications under the current rules close Dec 31.",
+  "type": "image",
+  "alts": [
+   "BCBA candidates 2 days Last call: applications under the current rules close Dec 31. Complete means payment and all required documents."
+  ],
+  "count": 1
+ },
+ "2026-12-30-teaser": {
+  "key": "d30_teaser",
+  "date": "Wed, Dec 30",
+  "hook": "Something new is coming on January 1.",
+  "type": "image",
+  "alts": [
+   "Coming soon 01.01 Something new is coming. TherapyPM 2.0. Turn on post notifications."
+  ],
+  "count": 1
+ },
+ "2026-12-31-tomorrow": {
+  "key": "d31_tomorrow",
+  "date": "Thu, Dec 31",
+  "hook": "Tomorrow.",
+  "type": "image",
+  "alts": [
+   "Happy New Year 🎉 Tomorrow. TherapyPM 2.0"
+  ],
+  "count": 1
+ },
+ "2027-01-03-f2-denials": {
+  "key": "j03",
+  "date": "Sun, Jan 3",
+  "hook": "Stop working the same denial twice.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #2 Stop working the same denial twice. Denial management by root cause.",
+   "The problem New codes, new denials Week 1 of the 2027 codes Denials worked one claim at a time The same denial comes back next month",
+   "Meet the feature Denials, grouped by why Why claims were denied · last 90 days Sample data Authorization missing or expired Preventable $4,200 Work Code not covered yet New 2027 codes $2,850 Work Eligibility Preventable $1,600 Work Other / unclassified Check remark codes $480 Work",
+   "How it works · 1 Grouped By root cause TherapyPM reads the payer's remark codes and groups every denial by the reason behind it.",
+   "How it works · 2 Measured The numbers that matter Denial rate against your target, how much was preventable, and how much you've recovered.",
+   "How it works · 3 Routed From cause to action Send a whole group to the right person's work queue, or open any claim straight into follow-up.",
+   "The difference Before vs after Before Same denial, reworked every month. With 2.0 Fix the cause once. Watch the rate drop.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #3: work queues & routing"
+  ],
+  "count": 8
+ },
+ "2027-01-04-f3-work-queues": {
+  "key": "j04",
+  "date": "Mon, Jan 4",
+  "hook": "Every denial lands on the right desk. Automatically.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #3 Every denial lands on the right desk. Automatically. Work queues & routing.",
+   "The problem \"Who's following up on this?\" A shared inbox nobody owns Follow-up depends on memory Claims go stale quietly",
+   "Meet the feature Everyone's list for today Work queues · today Sample data Priya (billing) ABA Medicaid denials $3,180 Open Marcus (billing) Commercial follow-up $2,400 Open Unassigned No rule matched yet $610 Assign",
+   "How it works · 1 Rules Set it once Write simple rules, like \"ABA Medicaid denials go to Priya.\" Checked top to bottom.",
+   "How it works · 2 Daily Runs every morning Each new denial or stalled claim is assigned automatically before your team logs in.",
+   "How it works · 3 Visible Nothing hides Anything no rule matched sits in an Unassigned list until someone takes it.",
+   "The difference Before vs after Before Sticky notes and \"I thought you had it.\" With 2.0 A ranked list for every person, every morning.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #4: automatic eligibility checks"
+  ],
+  "count": 8
+ },
+ "2027-01-05-f4-eligibility": {
+  "key": "j05",
+  "date": "Tue, Jan 5",
+  "hook": "January plan changes? Caught before the session.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #4 January plan changes? Caught before the session. Automatic eligibility checks.",
+   "The problem January is when coverage changes New plans and reset deductibles Policies that quietly ended Found out from a denial weeks later",
+   "Meet the feature Only the problems, sorted by next session Eligibility · needs attention Sample data Client A Inactive coverage · session tomorrow Fix Client B Plan changed · session Thu Review Client C Not found at payer · session Fri Fix Client D No answer from payer Retry",
+   "How it works · 1 Automatic Checks run on their own Coverage is checked automatically through pVerify, without anyone clicking \"check.\"",
+   "How it works · 2 Filtered Only problems surface Inactive, not found, plan or benefits changed, or no answer. Everyone else is fine.",
+   "How it works · 3 Actionable A next step on every result Sorted by the client's next session, so the front desk fixes it before the visit.",
+   "The difference Before vs after Before Coverage problems found after the denial. With 2.0 Fixed before the client walks in.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #5: underpayment detection"
+  ],
+  "count": 8
+ },
+ "2027-01-06-f5-underpayments": {
+  "key": "j06",
+  "date": "Wed, Jan 6",
+  "hook": "Paid less than your contract? You'll know.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #5 Paid less than your contract? You'll know. Underpayment detection.",
+   "The problem Short-pays hide inside \"paid\" claims Claim says paid, so nobody looks Small gaps on every line They add up over a year",
+   "Meet the feature Expected vs allowed, line by line Underpaid lines Sample data Payer X · 97153 Expected $56.00 · Allowed $48.00 −$8.00 Dispute Payer X · 97153 Same payer, same code −$8.00 Dispute Payer Y · 92507 Expected $95.00 · Allowed $91.00 −$4.00 Accept",
+   "How it works · 1 Compared Every line vs your contract Each paid line is checked against the contracted rate in your fee schedules.",
+   "How it works · 2 Patterns Same payer, same code Spot a payer short-paying the same code again and again.",
+   "How it works · 3 Decided Dispute or accept Dispute opens a pre-filled appeal. Accept goes through write-off approval, never silently.",
+   "The difference Before vs after Before Short-pays nobody noticed. With 2.0 Every gap caught, disputed or approved.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Switching at your pace with Classic view"
+  ],
+  "count": 8
+ },
+ "2027-01-07-classic-view": {
+  "key": "j07",
+  "date": "Thu, Jan 7",
+  "hook": "Love the old screens? Keep them while you switch.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 Love the old screens? Keep them while you switch. For existing TherapyPM customers.",
+   "The problem Change is hard on a busy Monday New screens to learn Patients still need care Billing still needs to go out",
+   "Meet the feature Switch whenever you like View Toggle TherapyPM 2.0 New Action Center and workflows On Classic view The screens you know Switch",
+   "How it works · 1 Toggle Classic view Move between 2.0 and Classic view any time while your team gets comfortable.",
+   "How it works · 2 FAQ Answers in the screen Built-in FAQs explain each new screen right where you are.",
+   "How it works · 3 Videos Short walkthroughs Videos show every new workflow, step by step.",
+   "The difference Before vs after Before A big-bang switch over a weekend. With 2.0 Roll out 2.0 team by team, at your pace.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #6: the appeals tracker"
+  ],
+  "count": 8
+ },
+ "2027-01-08-f6-appeals": {
+  "key": "j08",
+  "date": "Fri, Jan 8",
+  "hook": "Every appeal, from draft to decision.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #6 Every appeal, from draft to decision. The appeals tracker.",
+   "The problem Deadlines live in someone's inbox Filing windows missed No idea what's waiting on the payer Recovered money never tracked",
+   "Meet the feature Every appeal, every deadline Appeals Sample data Claim #1042 · Payer X Waiting on payer · decision due in 5 days $720 Open Claim #0988 · Payer Y Decision overdue $1,150 Escalate Claim #0951 · Payer X Won · recovered $480 View",
+   "How it works · 1 Stakes What's on the line The amount at stake on every appeal, so you work the biggest first.",
+   "How it works · 2 Progress Draft to decision Draft, sent, waiting on the payer, decided. Always know where it stands.",
+   "How it works · 3 Deadlines Never miss a window When the payer owes an answer, and the last day to escalate to the next level.",
+   "The difference Before vs after Before Appeals in inboxes and spreadsheets. With 2.0 Every appeal tracked to the dollar.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #7: posting exceptions"
+  ],
+  "count": 8
+ },
+ "2027-01-09-f7-posting-exceptions": {
+  "key": "j09",
+  "date": "Sat, Jan 9",
+  "hook": "The payments that didn't post cleanly. In one place.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #7 The payments that didn't post cleanly. In one place. Posting exceptions.",
+   "The problem Most payments post themselves The rest fail silently Duplicates and takebacks slip through Cash sits unapplied",
+   "Meet the feature One review list Posting exceptions · last 30 days Sample data No matching claim ERA line from Payer X $160 Review Possible duplicate Same claim, same amount $95 Review Taken back Payer recouped a payment −$210 Review Unapplied cash Money received, not applied $100 Apply",
+   "How it works · 1 Collected Every exception in one list No claim found, duplicates, overpayments, takebacks and unapplied cash.",
+   "How it works · 2 Fixed Fix or post Open each line, fix it or post it, then mark it reviewed.",
+   "How it works · 3 Paper EOBs too Post paper EOBs from the same screen.",
+   "The difference Before vs after Before Money that quietly never posted. With 2.0 Every line posted or explained.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #8: cash forecasting"
+  ],
+  "count": 8
+ },
+ "2027-01-10-f8-cash-forecast": {
+  "key": "j10",
+  "date": "Sun, Jan 10",
+  "hook": "Know what's coming in the next 8 weeks.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #8 Know what's coming in the next 8 weeks. Cash & revenue forecasting.",
+   "The problem Payroll is due Friday Payer payments arrive \"sometime\" Hiring decisions on gut feel Surprises at month-end",
+   "Meet the feature Cash & revenue at a glance Expected this month $84k Dates of service this month Expected next 30 days $96k Forecast from unpaid claims Overdue $12k Past each payer's usual days Days to pay 31 Median, all payers Sample data.",
+   "How it works · 1 Forecast The next 8 weeks Expected payments by week, based on each payer's usual days to pay.",
+   "How it works · 2 Compare Expected vs received Month by month, so you see gaps early.",
+   "How it works · 3 Drill in By age and payer What's unpaid, overdue or at risk from denials, payer by payer.",
+   "The difference Before vs after Before Guessing when cash will land. With 2.0 Planning payroll with real numbers.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #9: the AR dashboard"
+  ],
+  "count": 8
+ },
+ "2027-01-11-f9-ar-dashboard": {
+  "key": "j11",
+  "date": "Mon, Jan 11",
+  "hook": "Your AR, by age and payer, at a glance.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #9 Your AR, by age and payer, at a glance. The AR dashboard.",
+   "The problem Aging reports nobody reads Long tables, no story Hard to know where to start Old money gets older",
+   "Meet the feature Open AR by age Open insurance AR Sample data 0–30 days $42k 31–60 days $18k 61–90 days $9k 120+ days Payer X holds 40% $14k Work",
+   "How it works · 1 Picture Age at a glance Open insurance AR by bucket, from 0–30 days to 120+.",
+   "How it works · 2 Callout The biggest problem first The payer holding the largest share is called out for you.",
+   "How it works · 3 Ledger Detail when you need it One click to the AR ledger, line by line.",
+   "The difference Before vs after Before A 40-page aging report. With 2.0 Know where to start in 10 seconds.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #10: secondary claims & fee schedules"
+  ],
+  "count": 8
+ },
+ "2027-01-12-f10-secondary-fees": {
+  "key": "j12",
+  "date": "Tue, Jan 12",
+  "hook": "Secondary claims and fee schedules, without the spreadsheet.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #10 Secondary claims and fee schedules, without the spreadsheet. Secondary claims & fee schedules.",
+   "The problem Two things that live outside billing Secondaries forgotten after the primary pays Contracted rates in a spreadsheet Expected payments are guesses",
+   "Meet the feature Secondaries, never forgotten Secondary claims Sample data Claim #1101 Primary paid · ready for secondary $64 Bill Claim #1097 Primary paid · ready for secondary $38 Bill Claim #1090 Secondary sent $52 View",
+   "How it works · 1 Secondary Its own list Every claim ready for a secondary payer, in one place.",
+   "How it works · 2 Rates Fee schedules per payer Every payer's contracted rates live inside TherapyPM.",
+   "How it works · 3 Smarter Rates power everything Expected payments, underpayment checks and cash forecasting all use them.",
+   "The difference Before vs after Before Rates in Excel. Secondaries forgotten. With 2.0 One source of truth for every payer.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #11: patient statements & payment plans"
+  ],
+  "count": 8
+ },
+ "2027-01-13-f11-patient-billing": {
+  "key": "j13",
+  "date": "Wed, Jan 13",
+  "hook": "Patient balances, handled kindly.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #11 Patient balances, handled kindly. Patient statements & payment plans.",
+   "The problem January deductibles mean bigger balances Awkward money conversations Confusing statements Balances that age",
+   "Meet the feature Clear statements Patient statement · sample Sample data Sessions this month 8 sessions $0 Deductible applied Plan reset Jan 1 $240 Payment plan 3 payments of $80 $80/mo Set up",
+   "How it works · 1 Clear Easy to read Statements that show families exactly what they owe and why.",
+   "How it works · 2 Flexible Payment plans Spread a balance over time in a few clicks.",
+   "How it works · 3 Tracked Paid vs open See what's been paid and what's still due.",
+   "The difference Before vs after Before Surprise bills and awkward calls. With 2.0 Clear balances families can plan for.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #12: write-off approvals & refunds"
+  ],
+  "count": 8
+ },
+ "2027-01-14-f12-writeoffs": {
+  "key": "j14",
+  "date": "Thu, Jan 14",
+  "hook": "No more silent write-offs.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #12 No more silent write-offs. Write-off approvals, credit balances & refunds.",
+   "The problem Write-offs with no paper trail Money written off by anyone Credit balances forgotten Surprises at audit time",
+   "Meet the feature Every write-off, approved Write-off approvals Sample data Claim #1012 Requested by billing · small balance $18 Approve Claim #0997 Requested by billing · timely filing $240 Review Credit balance Client overpaid · refund due $60 Refund",
+   "How it works · 1 Queue Who, why, how much Every write-off request shows who asked, the reason and the amount.",
+   "How it works · 2 Decide Approve or reject Approvers act in one click.",
+   "How it works · 3 Refunds Credit balances tracked Overpayments are tracked until they're refunded, with a clear history.",
+   "The difference Before vs after Before Write-offs nobody knew about. With 2.0 Every dollar accounted for.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #13: staff compliance"
+  ],
+  "count": 8
+ },
+ "2027-01-15-f13-staff-compliance": {
+  "key": "j15",
+  "date": "Fri, Jan 15",
+  "hook": "Expired documents? Caught before they block billing.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #13 Expired documents? Caught before they block billing. Staff compliance.",
+   "The problem One expired license stops billing Tracked in binders and spreadsheets Found when a claim is denied Audit prep takes days",
+   "Meet the feature Everything, by staff member Staff compliance Sample data J. Rivera · RBT 2 expired documents Act now Open A. Chen · SLP License expires in 21 days Soon Open M. Patel · BCBA CPR renewal due Soon Open",
+   "How it works · 1 Summary One strip, every risk Expired, expiring in 30 days, supervision, exclusion matches and offboarding.",
+   "How it works · 2 Sorted Act now vs due soon Every staff member ranked by urgency.",
+   "How it works · 3 Export Audit-ready Export the whole picture to CSV in one click.",
+   "The difference Before vs after Before Binders and last-minute audit panic. With 2.0 Every document current, every day.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #14: RBT supervision tracking"
+  ],
+  "count": 8
+ },
+ "2027-01-16-f14-rbt-supervision": {
+  "key": "j16",
+  "date": "Sat, Jan 16",
+  "hook": "RBT supervision: missed and at-risk, flagged early.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #14 RBT supervision: missed and at-risk, flagged early. RBT supervision tracking.",
+   "The problem You find out at month-end Supervision already missed Certification at risk Payer requirements at risk",
+   "Meet the feature Supervision, as the month goes RBT supervision · this month Sample data RBT 1 Supervision missed Schedule RBT 2 At risk · 4 days left Schedule RBT 3 On track",
+   "How it works · 1 Missed Already behind RBTs who have missed their supervision requirement.",
+   "How it works · 2 At risk Still time to fix RBTs at risk of missing it before the month ends.",
+   "How it works · 3 Next Who to schedule BCBAs see exactly who to supervise next.",
+   "The difference Before vs after Before A month-end scramble. With 2.0 Supervision on track all month.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #15: exclusion screening"
+  ],
+  "count": 8
+ },
+ "2027-01-17-f15-exclusion": {
+  "key": "j17",
+  "date": "Sun, Jan 17",
+  "hook": "Know if anyone on your team appears on an exclusion list.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #15 Know if anyone on your team appears on an exclusion list. Exclusion screening.",
+   "The problem A serious compliance risk Government programs don't pay for excluded individuals Checks done in a separate portal Easy to forget for new hires",
+   "Meet the feature Screening, built into compliance Exclusion screening Sample data All staff screened Last run this month 0 Potential match Needs review 1 Review Cleared Reviewed and documented 1",
+   "How it works · 1 Built in Next to everything else Screening sits beside documents and supervision in staff compliance.",
+   "How it works · 2 Surfaced Potential matches flagged Anything that needs a second look is flagged for review.",
+   "How it works · 3 Recorded Review and clear Clear it and keep a record of the review.",
+   "The difference Before vs after Before A separate portal, checked \"when we remember.\" With 2.0 Screening in the same place as everything else.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #16: offboarding alerts"
+  ],
+  "count": 8
+ },
+ "2027-01-18-f16-offboarding": {
+  "key": "j18",
+  "date": "Mon, Jan 18",
+  "hook": "Leaving staff with sessions still booked? We flag it.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #16 Leaving staff with sessions still booked? We flag it. Offboarding alerts.",
+   "The problem Someone gives notice Their calendar is still full Families find out last Cancellations pile up",
+   "Meet the feature Every leaving staff member Leaving staff Sample data Therapist 1 Leaving · 14 sessions booked after Reassign Therapist 2 Leaving · 3 sessions booked after Reassign Offboarding overdue Access and equipment 2 Open",
+   "How it works · 1 Flagged Sessions after the last day See every session still booked after someone's last day.",
+   "How it works · 2 Reassign Before families notice Move sessions to another provider ahead of time.",
+   "How it works · 3 Tasks Offboarding on track Overdue offboarding tasks are counted and visible.",
+   "The difference Before vs after Before Surprise cancellations. With 2.0 Smooth handovers for every family.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #17: payroll"
+  ],
+  "count": 8
+ },
+ "2027-01-19-f17-payroll": {
+  "key": "j19",
+  "date": "Tue, Jan 19",
+  "hook": "Payroll that starts from the sessions you delivered.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #17 Payroll that starts from the sessions you delivered. Payroll.",
+   "The problem Timesheets vs sessions They never quite match Missing timesheets on payday Overtime spotted too late",
+   "Meet the feature Pay runs: review, approve, paid Pay run · this week Sample data Timesheets not submitted 2 Remind Sessions flagged by staff 1 Review Overtime over 40 hours 1 Review Ready to approve 18 Approve",
+   "How it works · 1 Built From delivered sessions Pay runs start from timesheets and the sessions your team actually delivered.",
+   "How it works · 2 Flagged Before you approve Missing timesheets, flagged sessions, $0 pay and overtime.",
+   "How it works · 3 Exported Close it out Pay rates and adjustments in one place, then export and close.",
+   "The difference Before vs after Before Payroll errors and Friday surprises. With 2.0 Clean pay runs, every week.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #18: time clock & time off"
+  ],
+  "count": 8
+ },
+ "2027-01-20-f18-time-clock": {
+  "key": "j20",
+  "date": "Wed, Jan 20",
+  "hook": "Punch in. Request time off. See who's out.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #18 Punch in. Request time off. See who's out. Time clock, time off & the staff wallchart.",
+   "The problem Time off by text message A separate time-clock app \"I'm off Friday\" texts Absences found on the day",
+   "Meet the feature Who's out this month Staff wallchart · sample Sample data Therapist 1 PTO · Jan 12–14 Therapist 2 Sick leave · Jan 18 Pending request Therapist 3 · Jan 25 Approve",
+   "How it works · 1 Clock Punch in and out Staff clock in right inside TherapyPM. Hours flow to timesheets.",
+   "How it works · 2 Request Time off in two taps Requests come to you for approval.",
+   "How it works · 3 Wallchart The whole month See leave types, holidays and pending requests on one chart.",
+   "The difference Before vs after Before Texts, spreadsheets and surprises. With 2.0 Absences planned around, not discovered.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #19: broadcasts"
+  ],
+  "count": 8
+ },
+ "2027-01-21-f19-broadcasts": {
+  "key": "j21",
+  "date": "Thu, Jan 21",
+  "hook": "Policy update? Know who's read it.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #19 Policy update? Know who's read it. Broadcasts.",
+   "The problem Emails nobody opens Policy changes lost in inboxes No proof anyone read them Same question asked 10 times",
+   "Meet the feature Send it. Track it. Broadcast · Updated telehealth policy Sample data Acknowledged 24 Read, not acknowledged 5 Remind Not read yet 3 Remind",
+   "How it works · 1 Send To everyone or a group Announcements appear inside TherapyPM, not lost in email.",
+   "How it works · 2 Track Read and acknowledged See who has read and confirmed each update.",
+   "How it works · 3 Prove A record for audits Show exactly who acknowledged which policy, and when.",
+   "The difference Before vs after Before Hoping everyone read the email. With 2.0 Knowing who did.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #20: roles & permissions"
+  ],
+  "count": 8
+ },
+ "2027-01-22-f20-permissions": {
+  "key": "j22",
+  "date": "Fri, Jan 22",
+  "hook": "Everyone sees exactly what they need.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #20 Everyone sees exactly what they need. Roles & permissions.",
+   "The problem Everyone has admin More access than anyone needs Hard to change when roles change Risky for patient privacy",
+   "Meet the feature Access, role by role Roles & permissions Sample data Owner Everything Biller Claims, payments, AR BCBA Clients, schedule, supervision Front desk Schedule, eligibility",
+   "How it works · 1 Roles Set up once Create roles like owner, biller, BCBA, RBT and front desk.",
+   "How it works · 2 Menus Menu-level control Decide exactly which screens each role can open.",
+   "How it works · 3 Change As people move Update access the moment someone changes role or leaves.",
+   "The difference Before vs after Before Admin access for everyone. With 2.0 Minimum necessary, by design.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #21: global search"
+  ],
+  "count": 8
+ },
+ "2027-01-23-f21-search": {
+  "key": "j23",
+  "date": "Sat, Jan 23",
+  "hook": "Find any patient, claim or payment in one search.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #21 Find any patient, claim or payment in one search. Global search.",
+   "The problem 6 clicks to find one claim Menus inside menus Every lookup interrupts the work Minutes lost, all day",
+   "Meet the feature One search bar Search: \"1042\" ⌘K Claim #1042 Claims Open Payment ref 1042-A Payments Open Client 1042 Patients Open",
+   "How it works · 1 Everything One box Patients, claims, payments, staff and pages.",
+   "How it works · 2 Grouped Right result first Results grouped so you jump straight to the right one.",
+   "How it works · 3 Fast Shortcut + quick create Search from anywhere, and add new items in one click.",
+   "The difference Before vs after Before Clicking through menus. With 2.0 Type it, open it.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #22: the new reports"
+  ],
+  "count": 8
+ },
+ "2027-01-24-f22-reports": {
+  "key": "j24",
+  "date": "Sun, Jan 24",
+  "hook": "Reports, rebuilt.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #22 Reports, rebuilt. The new reports.",
+   "The problem Reports nobody can find Dozens of reports, no structure Hard to find the right one Exports that need cleanup",
+   "Meet the feature Organized by what you need Reports New Staff reports Credentials, hours, supervision Open Patient reports Authorizations, sessions Open Billing reports Rendered not billed, AR Open Excel reports Exports Open",
+   "How it works · 1 Organized By area Staff, patient, scheduling and billing reports in one place.",
+   "How it works · 2 Findable Right report, fast Find what you need without hunting.",
+   "How it works · 3 Excel Dig deeper Export to Excel when you want to slice the numbers.",
+   "The difference Before vs after Before Hunting for the right report. With 2.0 The numbers you need, organized.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #23: Progressly data collection"
+  ],
+  "count": 8
+ },
+ "2027-01-25-f23-progressly": {
+  "key": "j25",
+  "date": "Mon, Jan 25",
+  "hook": "Session data collection, connected.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #23 Session data collection, connected. Progressly data collection.",
+   "The problem Two apps, two logins Session data in one app Scheduling and billing in another Clinicians switching all day",
+   "Meet the feature Open Progressly from TherapyPM Progressly · sample session Single sign-on Goal: Requesting Trial data 8/10 Goal: Turn-taking Trial data 6/10 Behavior: Elopement Frequency 2",
+   "How it works · 1 SSO One login Open Progressly straight from TherapyPM with single sign-on.",
+   "How it works · 2 Built for Every discipline Data collection for ABA, speech, OT and mental health clinicians.",
+   "How it works · 3 Connected One team Clinical data and practice management working together.",
+   "The difference Before vs after Before Two apps and two passwords. With 2.0 One login, connected workflows.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #24: the patient portal"
+  ],
+  "count": 8
+ },
+ "2027-01-26-f24-portal": {
+  "key": "j26",
+  "date": "Tue, Jan 26",
+  "hook": "A portal your families will actually use.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #24 A portal your families will actually use. The patient portal.",
+   "The problem \"Just a quick question\" calls The phone never stops Front desk pulled from families in the room Same questions every week",
+   "Meet the feature One place for families Patient portal · sample Sample data Upcoming sessions View Statements View Messages from the clinic Open",
+   "How it works · 1 Self-serve Answers without a call Families find what they need on their own time.",
+   "How it works · 2 Branded Your clinic A portal that feels like part of your practice.",
+   "How it works · 3 Time back For your front desk Fewer calls, more attention for families in the room.",
+   "The difference Before vs after Before Phone tag all day. With 2.0 Families served without a call.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Feature #25: ready for the 2027 CPT codes"
+  ],
+  "count": 8
+ },
+ "2027-01-27-f25-cpt-ready": {
+  "key": "j27",
+  "date": "Wed, Jan 27",
+  "hook": "The 2027 codes are live. TherapyPM 2.0 is ready.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #25 The 2027 codes are live. TherapyPM 2.0 is ready. Ready for the 2027 CPT codes.",
+   "The problem January 1 changed the codes ABA: 6 new codes, all 9715x revised 0362T and 0373T deleted Speech: 92507 replaced by 10 codes",
+   "Meet the feature Supported from day one 2027 codes TherapyPM 2.0 ABA 97148, +97149, 97159, +97160, 97173, 97180 Supported Speech 92654 – 92663 Supported Group speech 92508 Supported",
+   "How it works · 1 Bill The new codes Bill the 2027 ABA and speech codes without workarounds.",
+   "How it works · 2 Track Auths and fee schedules Authorizations and contracted rates work with the new codes.",
+   "How it works · 3 Catch New-code denials Denial management groups any new-code denials by cause.",
+   "The difference Before vs after Before Workarounds for every new code. With 2.0 Ready on day one.",
+   "See it yourself See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow Switching to 2.0: myth vs reality"
+  ],
+  "count": 8
+ },
+ "2027-01-28-switching-myth": {
+  "key": "j28_objection",
+  "date": "Thu, Jan 28",
+  "hook": "'Switching software is too risky.'",
+  "type": "image",
+  "alts": [
+   "Myth vs reality Myth \"Switching software is too risky.\" Reality 14-day free trial · Monthly billing, no lock-in · Classic view while your team adjusts Try TherapyPM 2.0 on your own practice."
+  ],
+  "count": 1
+ },
+ "2027-01-29-five-tools": {
+  "key": "j29_compare",
+  "date": "Fri, Jan 29",
+  "hook": "5 tabs vs TherapyPM 2.0",
+  "type": "image",
+  "alts": [
+   "Your stack 5 tools vs TherapyPM 2.0 5 tools Spreadsheet Calendar Billing portal Payroll app Compliance binder 2.0 Scheduling Billing & denials Cash forecast Payroll Compliance One system. 14-day free trial, link in bio."
+  ],
+  "count": 1
+ },
+ "2027-01-30-recap": {
+  "key": "j30_recap",
+  "date": "Sat, Jan 30",
+  "hook": "25 features. 1 system. TherapyPM 2.0.",
+  "type": "carousel",
+  "alts": [
+   "The tour 25 features. 1 system. TherapyPM 2.0. Save this recap.",
+   "Get paid · 1 Billing that finds the money #1 Action Center #2 Denials by root cause #3 Work queues & routing #4 Automatic eligibility #5 Underpayment detection",
+   "Get paid · 2 Nothing slips through #6 Appeals tracker #7 Posting exceptions #8 Cash forecasting #9 AR dashboard #10 Secondary claims & fee schedules",
+   "Get paid · 3 Clean books #11 Patient statements & payment plans #12 Write-off approvals & refunds",
+   "Your team Compliance and payroll #13 Staff compliance #14 RBT supervision #15 Exclusion screening #16 Offboarding alerts #17 Payroll #18 Time clock & wallchart",
+   "Run the practice Everything else #19 Broadcasts #20 Roles & permissions #21 Global search #22 New reports #23 Progressly #24 Patient portal",
+   "And #25 Ready for the 2027 CPT codes Plus Classic view, so your team switches at its own pace.",
+   "Save + share See it on your own practice. 14-day free trial, link in bio. Or DM us \"2.0\". Follow @use.therapypm"
+  ],
+  "count": 8
+ },
+ "2027-01-31-demo-cta": {
+  "key": "j31_cta",
+  "date": "Sun, Jan 31",
+  "hook": "See TherapyPM 2.0 on your own data.",
+  "type": "image",
+  "alts": [
+   "TherapyPM 2.0 See it on your own practice. Demo Book 20 minutes Trial 14 days free DM Send us \"2.0\" Link in bio."
+  ],
+  "count": 1
+ }
+}
