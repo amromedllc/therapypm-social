@@ -1,4 +1,43 @@
 {
+ "2026-12-03-slp-quiz": {
+  "key": "post10_slp_quiz",
+  "date": "Thu, Dec 3",
+  "hook": "Guess the code",
+  "type": "carousel",
+  "alts": [
+   "SLP quiz · 2027 codes Guess the code. 3 speech therapy sessions. Which 2027 code would you bill? Comment your answers, then swipe to the end.",
+   "Session 1 Q1 30 minutes, fluency Individual session working on a client's stuttering. Your answer Comment it below 👇",
+   "Session 2 Q2 45 minutes, articulation + expressive language Individual session targeting both speech sounds and language in the same visit. Your answer Comment it below 👇",
+   "Session 3 Q3 Group of 3, language Three children in one language treatment group. Your answer Comment it below 👇",
+   "Answers How did you do? Session Code Q1 92654 Fluency base code (first 30 min) Q2 92660 + 92661 Combined speech sound + language: 30 min base + 15 min add-on Q3 92508 Now the stand-alone group code (2+ people) Based on ASHA's descriptions of the 2027 codes. Check CPT time rules and each payer's policy.",
+   "Share this Tag an SLP to see if they get 3/3. More 2027 code walkthroughs all December. Follow @use.therapypm"
+  ],
+  "count": 6
+ },
+ "2026-12-04-auths-jan1": {
+  "key": "post11_auths_jan1",
+  "date": "Fri, Dec 4",
+  "hook": "Your auth runs through March. Your codes change Jan 1.",
+  "type": "carousel",
+  "alts": [
+   "Authorizations · CPT 2027 Your auth runs through March. Your codes change Jan 1. Now what? Here's the checklist for ABA and speech practices.",
+   "The problem Auths don't reset on Jan 1. Codes do. Many open authorizations list 92507 or the current 97151–97158 descriptions. From January 1, claims go out under the 2027 codes. The risk A mismatch between the auth and the claim can mean a denial, even for approved care.",
+   "Step 1 Ask each payer 4 questions Will you honor open auths after Jan 1? Do you need a new or updated auth? How will approved units carry over? When do you start accepting the new codes? Write down the date, the rep's name and the reference number for every call.",
+   "Step 2 Get your house in order List every auth active past Dec 31 Flag ones listing 92507 or 9715x codes Update auth tracking with the new codes Watch your first January claims closely",
+   "Save + share Send this to whoever manages your auths. We're covering the 2027 code changes all December. Follow @use.therapypm"
+  ],
+  "count": 5
+ },
+ "2026-12-05-poll": {
+  "key": "post12_poll",
+  "date": "Sat, Dec 5",
+  "hook": "Which eats more of your week?",
+  "type": "image",
+  "alts": [
+   "Be honest Which eats more of your week? A Scheduling B Notes C Billing Comment your letter 👇"
+  ],
+  "count": 1
+ },
  "2026-12-06-ot-2027": {
   "key": "d06_ot",
   "date": "Sun, Dec 6",
@@ -327,6 +366,38 @@
    "Happy New Year 🎉 Tomorrow. TherapyPM 2.0"
   ],
   "count": 1
+ },
+ "2027-01-01-therapypm-2-0-launch": {
+  "key": "post13_launch_2_0",
+  "date": "Fri, Jan 1",
+  "hook": "Introducing TherapyPM 2.0",
+  "type": "carousel",
+  "alts": [
+   "Introducing 2.0 TherapyPM 2.0 is here.",
+   "Rebuilt around one question What's blocking money or care right now? Needs attention Sample data Sessions rendered, not billed 116 Fix Expired authorizations 24 Fix Claims needing follow-up 12 Fix Sessions missing a signature 38 Fix Staff missing credentials 3 Fix",
+   "What's new Everything in one place Action Center Your day, prioritised Denials & AR Fixed by root cause Cash forecast Next 8 weeks Eligibility Checked automatically Compliance Docs & supervision Payroll From timesheets",
+   "Ready on day one Built for the 2027 CPT codes The new ABA and speech therapy codes go live on January 1. TherapyPM 2.0 supports them from the start. Built for ABA, speech, OT and mental health practices",
+   "Next 30 days One feature a day Week 1 The launch Week 2 Get paid Week 3 Your team Week 4 Run the practice",
+   "See it yourself 14-day free trial. Monthly billing. No lock-in. Link in bio, or DM us \"2.0\". Follow @use.therapypm"
+  ],
+  "count": 6
+ },
+ "2027-01-02-f1-action-center": {
+  "key": "post14_f1_action_center",
+  "date": "Sat, Jan 2",
+  "hook": "Feature #1: Your morning, sorted.",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0 · Feature #1 Your morning, sorted. Meet the Action Center: one list of everything blocking money or care.",
+   "The problem 5 screens. 3 spreadsheets. Still missing things. Unbilled sessions found at month-end Auths that expired last week Claims nobody followed up A credential that quietly lapsed",
+   "Meet the Action Center One list. What blocks money or care, first. Needs attention Sample data Sessions rendered, not billed Billing 116 Create claims Expired authorizations Intake 24 Renew Claims needing follow-up Billing 12 Follow up Sessions missing a signature Clinicians 38 Open list Staff missing credentials HR 3 Open list",
+   "How it works · 1 Counted Every blocker, in one place Unbilled sessions, expired auths, claims to follow up, missing signatures, staff credentials. Counted automatically, refreshed through the day.",
+   "How it works · 2 Owned Every item belongs to a team Billing, intake, clinicians or HR. Filter to your team and see only what's yours.",
+   "How it works · 3 Fixed One click from count to fix Create claims, renew an auth, follow up, send a reminder. When the count hits zero, the item leaves the list.",
+   "The difference Before vs after Before Hunting across reports. Problems found at month-end. With 2.0 One ranked list every morning. Problems fixed the same day.",
+   "See it yourself Start every day knowing what to fix first. 14-day free trial, link in bio. Or DM us \"2.0\". Tomorrow · Feature #2 Denial management by root cause"
+  ],
+  "count": 8
  },
  "2027-01-03-f2-denials": {
   "key": "j03",
