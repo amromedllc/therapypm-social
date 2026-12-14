@@ -870,5 +870,22 @@
    "TherapyPM 2.0 See it on your own practice. Demo Book 20 minutes Trial 14 days free DM Send us \"2.0\" Link in bio."
   ],
   "count": 1
+ },
+ "2026-12-16-therapypm-2-0-teaser": {
+  "count": 6,
+  "key": "post_2_0_teaser",
+  "date": "Wed, Dec 16",
+  "hook": "TherapyPM 2.0 is coming",
+  "type": "carousel",
+  "alts": [
+   "TherapyPM 2.0, live January 1, 2027. Rebuilt around what therapy practices asked for: less busywork, faster payments, happier staff and more engaged clients. 146 new features, 13 areas of your practice, 0 data to move.",
+   "146 features across every part of your practice: Payments and collections 21, Scheduling and authorizations 18, Clinical 14, Billing 14, Payroll and staff 14, Onboarding and setup 12, Automations 11, Reports and insights 10, Security and control 9, Communication 8, Client portal 6, Forms and intake 5, Integrations 4.",
+   "Scheduling and authorizations, 18 new. Authorizations that fill themselves in: authorization letter reader, online booking, built-in telehealth, smart reminders by text and email.",
+   "Clinical, 14 new. Session notes in a fraction of the time: AI-assisted session notes, note integrity checks, program library, data collection integrations.",
+   "Billing and payments, 35 new. Get paid faster, and get paid in full: claim scrub rules, underpayment detection, denials and appeal letters, payment plans and branded statements.",
+   "Automations, 11 new. Work that gets done while you sleep: automatic billing, ERA automation, automatic eligibility runs, authorization alerts.",
+   "Client portal, 6 new. A portal families will actually use: client Today page with one-tap Join, installable client app, sign visits online, progress tracking.",
+   "Ready for the 2027 codes. One new feature, every day: we're walking through all 146 features in detail, one per day, starting January 1. Follow @use.therapypm. Learn more at therapypms.com."
+  ]
  }
 }
